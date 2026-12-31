@@ -1,0 +1,26 @@
+{
+  "name": "golden-journey",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The Golden Journey — A Secret Romantic New Year Surprise for Priti from Sourav",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:logic": "node tests/logic.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "framer-motion": "^12.6.3",
+    "gsap": "^3.12.7",
+    "lucide-react": "^0.487.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.5"
+  }
+}
